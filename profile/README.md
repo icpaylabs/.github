@@ -4,82 +4,60 @@
 
 ICPay Labs is a technology organization developing decentralized infrastructure, financial applications, cloud services, and developer tools powered by the Internet Computer.
 
-We focus on making decentralized technology practical, accessible, and production-ready through reliable engineering, thoughtful product design, and open-source development.
-
-## Products & Ecosystem
-
-Our ecosystem brings together infrastructure and applications designed for individuals, developers, and businesses.
-
-### ICPay
-**Digital Payments & Wallet Infrastructure**
-
-A digital wallet and payment platform built on the Internet Computer. Supports username-based payment identities, ICP transfers, and integrated services through Internet Identity.
-
-Website: [icpay.app](https://icpay.app)
-
-### ICBucket
-**Decentralized Cloud Storage**
-
-On-chain object storage with API access, developer SDKs, encryption, and content delivery. Built for application assets, backups, media, and decentralized data infrastructure.
-
-Website: [icpay.app/icbucket](https://icpay.app/icbucket)
-
-### icCron
-**Autonomous Job Scheduling**
-
-A decentralized scheduling and webhook execution service powered by Internet Computer canisters. Designed for reliable automation without conventional cron server infrastructure.
-
-Website: [icpay.app/iccron](https://icpay.app/iccron)
-
-### ICFalcon
-**Motoko Development Framework**
-
-A development framework for building Internet Computer applications, featuring structured project architecture, CLI tooling, scaffolding, testing workflows, and frontend integration.
-
-Website: [icpay.app/icfalcon](https://icpay.app/icfalcon)
-
-### Channels
-**Decentralized Community Infrastructure**
-
-Community features supporting public discovery, private invitations, and content publishing across the ICPay ecosystem.
-
-Website: [icpay.app](https://icpay.app)
-
-## Engineering Principles
-
-We build with a focus on:
-
-- **Decentralization** — Leveraging Internet Computer infrastructure and on-chain execution.
-- **Security** — Prioritizing identity, access control, and secure system architecture.
-- **Reliability** — Building maintainable systems with predictable behavior.
-- **Developer Experience** — Providing well-designed APIs, SDKs, and documentation.
-- **Open Source** — Supporting transparency and collaborative development.
-- **Scalability** — Designing modular systems for long-term growth.
-
-## Technology
-
-Our engineering stack includes:
-
-- **Blockchain:** Internet Computer Protocol (ICP), Motoko
-- **Systems:** Rust, distributed and on-chain architecture
-- **Languages:** TypeScript, JavaScript
-- **Frontend:** React, Next.js
-- **Backend:** Node.js and Internet Computer canisters
-
-## Open Source
-
-We believe decentralized infrastructure should be developed transparently and collaboratively.
-
-Our repositories contain the software, frameworks, SDKs, and developer tools powering the ICPay ecosystem.
-
-We welcome developers and contributors interested in decentralized applications, cloud infrastructure, and open-source engineering.
-
-## Contact
-
-- **Website:** [www.icpay.app](https://icpay.app)
-- **GitHub:** [github.com/icpaylabs](https://github.com/icpaylabs)
-- **Email:** [contact@icpay.cloud](mailto:contact@icpay.cloud)
+We build practical, secure, and scalable software designed to advance decentralized technology through engineering and open-source development.
 
 ---
 
-© 2026 ICPay Labs. All rights reserved.
+## Products & Ecosystem
+
+Our ecosystem consists of interconnected products serving users, developers, and businesses.
+
+| Product | Category | Description | Website |
+|:---|:---|:---|:---|
+| **ICPay** | Payments & Wallet | Digital wallet, payment identities, and ICP transfers. | [icpay.app](https://icpay.app) |
+| **ICBucket** | Cloud Storage | Decentralized object storage, APIs, SDKs, and content delivery. | [ICBucket](https://icpay.app/icbucket) |
+| **icCron** | Automation | Decentralized job scheduling and webhook execution. | [icCron](https://icpay.app/iccron) |
+| **ICFalcon** | Developer Tools | Development framework and tooling for Motoko applications. | [ICFalcon](https://icpay.app/icfalcon) |
+| **Channels** | Community | Community discovery, private invitations, and publishing. | [ICPay](https://icpay.app) |
+
+## Engineering Principles
+
+| Principle | Commitment |
+|:---|:---|
+| **Decentralization** | Leveraging Internet Computer architecture and on-chain execution. |
+| **Security** | Prioritizing identity, access control, and secure system design. |
+| **Reliability** | Building predictable, maintainable, and resilient services. |
+| **Developer Experience** | Providing consistent APIs, SDKs, and technical documentation. |
+| **Open Source** | Encouraging transparency and collaborative development. |
+| **Scalability** | Designing modular systems for long-term growth. |
+
+## Technology Stack
+
+| Domain | Technologies |
+|:---|:---|
+| Blockchain Infrastructure | Internet Computer Protocol (ICP) |
+| Smart Contracts & Backend | Motoko, Rust |
+| Programming Languages | TypeScript, JavaScript |
+| Frontend Development | React, Next.js |
+| Backend Development | Node.js, Internet Computer Canisters |
+| Architecture | Distributed Systems, On-chain Infrastructure |
+
+## Open Source & Collaboration
+
+We believe decentralized infrastructure should be developed transparently and collaboratively.
+
+Our repositories provide access to the software, frameworks, SDKs, and developer tools powering the ICPay ecosystem.
+
+We welcome developers and contributors interested in decentralized applications, cloud infrastructure, and open-source engineering.
+
+## Organization
+
+| Resource | Link |
+|:---|:---|
+| Official Website | [www.icpay.app](https://icpay.app) |
+| GitHub Organization | [github.com/icpaylabs](https://github.com/icpaylabs) |
+| Contact | [contact@icpay.cloud](mailto:contact@icpay.cloud) |
+
+---
+
+<sub>© 2026 ICPay Labs. All rights reserved.</sub>
